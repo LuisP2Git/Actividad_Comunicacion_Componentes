@@ -1,0 +1,101 @@
+.side-menu-container {
+  display: flex;
+  flex-direction: row;
+  width: 450px;
+  background: #111;
+  height: 100vh;
+  color: white;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* COLUMNA IZQUIERDA */
+.main-column {
+  display: flex;
+  flex-direction: column;
+  width: 160px;
+  gap: 20px;
+}
+
+.logo-box img {
+  width: 100%;
+  filter: brightness(0) invert(1);
+}
+
+.sena-logo {
+  width: 120px;
+  filter: brightness(0) invert(1); /* blanco estilo PDF */
+}
+
+/* MENÚ PRINCIPAL */
+.main-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.main-item {
+  background: #222;
+  border: none;
+  padding: 12px 10px;
+  text-align: left;
+  color: white;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 17px;
+  border-left: 5px solid transparent;
+}
+
+.main-item:hover {
+  background: #333;
+}
+
+.main-item.active {
+  background: #900;
+  border-left-color: white;
+}
+
+/* COLUMNA DERECHA */
+.submenu-column {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.submenu-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  border-bottom: 2px solid #444;
+  padding-bottom: 5px;
+  text-transform: uppercase;
+}
+
+/* SUBMENU */
+.submenu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sub-item {
+  background: #333;
+  border: none;
+  padding: 10px;
+  color: #ddd;
+  text-align: left;
+  font-size: 16px;
+}
+
+.sub-item:hover {
+  background: #555;
+}
+
+/* Submenú seleccionado */
+.active-sub {
+  background: white !important;
+  color: black !important;
+}

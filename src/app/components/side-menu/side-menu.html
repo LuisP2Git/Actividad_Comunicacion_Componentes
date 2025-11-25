@@ -1,0 +1,112 @@
+<div class="side-menu-container">
+
+  <!-- COLUMNA IZQUIERDA: LOGO + MENU PRINCIPAL -->
+  <div class="main-column">
+
+    <!-- LOGO SENA -->
+    <div class="logo-box">
+      <img src="/src/assets/sena-logo.png" alt="sena">
+    </div>
+
+    <!-- MENÚ PRINCIPAL -->
+    <div class="main-menu">
+
+      <button class="main-item"
+        [class.active]="mode === 'home'"
+        (click)="navigateMain('home')">
+        <i class="bi bi-house-door"></i> Home
+      </button>
+
+      <button class="main-item"
+        [class.active]="mode === 'search'"
+        (click)="navigateMain('search')">
+        <i class="bi bi-search"></i> Search
+      </button>
+
+      <button class="main-item"
+        [class.active]="mode === 'html'"
+        (click)="navigateMain('html')">
+        <i class="bi bi-code-slash"></i> HTML
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- COLUMNA DERECHA: SUBMENÚ -->
+  <div class="submenu-column">
+
+    <!-- TÍTULO DEL SUBMENÚ -->
+    <h3 class="submenu-title">{{ mode | uppercase }}</h3>
+
+    <!-- SUBMENÚ -->
+    <div class="submenu">
+
+      <!-- HOME -->
+      <ng-container *ngIf="mode === 'home'">
+
+        <button class="sub-item"
+          [class.active-sub]="selected === 'Sena presentation'"
+          (click)="select('Sena presentation')">
+          Sena presentation
+        </button>
+
+        <button class="sub-item"
+          [class.active-sub]="selected === 'Ficha 3066474'"
+          (click)="select('Ficha 3066474')">
+          Ficha 3066474
+        </button>
+
+        <button class="sub-item"
+          [class.active-sub]="selected === 'Ficha 3333333'"
+          (click)="select('Ficha 3333333')">
+          Ficha 3333333
+        </button>
+
+        <button class="sub-item"
+          [class.active-sub]="selected === 'Otra opción'"
+          (click)="select('Otra opción')">
+          Otra opción
+        </button>
+
+      </ng-container>
+
+      <!-- SEARCH -->
+      <ng-container *ngIf="mode === 'search'">
+
+        <button class="sub-item"
+          [class.active-sub]="selected === 'Buscar alumno'"
+          (click)="select('Buscar alumno')">
+          Buscar alumno
+        </button>
+
+        <button class="sub-item"
+          [class.active-sub]="selected === 'Buscar ficha'"
+          (click)="select('Buscar ficha')">
+          Buscar ficha
+        </button>
+
+      </ng-container>
+
+      <!-- HTML -->
+      <ng-container *ngIf="mode === 'html'">
+
+        <button class="sub-item"
+          [class.active-sub]="selected === 'Etiqueta p'"
+          (click)="select('Etiqueta p')">
+          Etiqueta &lt;p&gt;
+        </button>
+
+        <button class="sub-item"
+          [class.active-sub]="selected === 'Etiqueta div'"
+          (click)="select('Etiqueta div')">
+          Etiqueta &lt;div&gt;
+        </button>
+
+      </ng-container>
+
+    </div>
+
+  </div>
+
+</div>
